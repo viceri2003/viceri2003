@@ -1,6 +1,6 @@
 Hi there 👋
 
-My name is Victor Eriksson, Im a 2nd year computer science student at Umeå University.
+My name is Victor Eriksson, Im a 3rd year computer science student at Umeå University.
 
 - 🔭 I’m currently working on: School and individual projects
 - 🌱 I’m currently learning: Algorithmic problem solving and database management
